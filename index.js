@@ -4,7 +4,7 @@ const cron = require('node-cron');
 
 const bot = new Telegraf('8348681902:AAFTYd_TkpH2vVFHm777JqiGjRQulDc0uZk');
 const genAI = new GoogleGenerativeAI('AIzaSyAOZUGdsTQPVRe-a8K2FdxYpbJrPYkdhiE');
-const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
+const model = genAI.getGenerativeModel({ model: "gemini-pro" });
 
 const KANAL_ID = '@fomus_9565';
 
